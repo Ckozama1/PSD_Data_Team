@@ -18,10 +18,6 @@ listing:
     filter-ui: true
     fields: [image,title,description,categories]
     contents:
-      # - "amlr/amlr.qmd"
-      # - "sos/sos.qmd"
-      # - "calcofi/calcofi.qmd"
-      # - "ce/ce.qmd"
       - "databases/databases.qmd"
       - "workflows/workflows.qmd"
 ---

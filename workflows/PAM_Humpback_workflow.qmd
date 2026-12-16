@@ -9,7 +9,7 @@ format:
       body-width: 1200px
 image: images/AC_Humpback_Workflow.jpg
 categories: [workflows,cetacean,acoustics]
-description: Assessment workflow development for all species
+description: HARP data workflow for humpback, minke, and Bryde's whales
 contact: Ann Allen
 ---
 

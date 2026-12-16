@@ -1,0 +1,20 @@
+---
+title: "Acoustics: Towed Array Real-Time Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/PAM_TowedArray_Icon.png
+categories: [workflows,cetacean,acoustics]
+description: Workflow for real-time towed hydrophone array data.
+contact: Jennifer McCullough
+---
+
+![](images/PAM_TowedArray_Icon.png){fig-align="left" width="151"}
+
+### Current Status
+
+![](images/towedarray-PI-261215.png){fig-align="left"}
