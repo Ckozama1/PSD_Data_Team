@@ -1,5 +1,5 @@
 ---
-title: "Turtle Field Data Collection Workflow"
+title: "Turtle PMNM Data Collection Workflow"
 sidebar: main-docs
 format:
   html:
@@ -9,7 +9,7 @@ format:
       body-width: 1200px
 image: images/Turtle_Workflow.jpg
 categories: [workflows,turtle]
-description: Assessment workflow development for all species
+description: Workflow for turtle PMNM data collection to reproducible reports.
 contact: Marylou Staman
 ---
 
@@ -19,10 +19,10 @@ contact: Marylou Staman
 
 ![](images/Turtle_workflow.png){fig-align="left"}
 
-### Proposed System
+### Workflow Planning
 
-- ???
+- [Marylou’s PMNM Data Management/Workflow Improvement Project](https://docs.google.com/document/d/1aVTOSThkQ3QZabOv-5SyCytwzlr2sJz-O9cto8sotH4/edit?tab=t.xp1swpsphcje){target="_blank"}
 
 ### Proposed Front-End
 
-- ???
+- TBD

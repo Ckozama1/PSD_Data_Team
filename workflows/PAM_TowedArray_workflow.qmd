@@ -17,4 +17,4 @@ contact: Jennifer McCullough
 
 ### Current Status
 
-![](images/towedarray-PI-261215.png){fig-align="left"}
+![](images/towedarray-PI-261215_Transparent.png){fig-align="left"}
