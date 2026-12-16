@@ -9,7 +9,9 @@
   {
     "listing": "/index.html",
     "items": [
-      "/workflows/AC_Humpback_workflow.html",
+      "/workflows/PAM_DASBR_workflow.html",
+      "/workflows/PAM_Humpback_workflow.html",
+      "/workflows/PAM_TowedArray_workflow.html",
       "/workflows/assessment.html",
       "/databases/BioSamples.html",
       "/databases/CampGear.html",
