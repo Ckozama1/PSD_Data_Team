@@ -17,7 +17,15 @@ Tools for developing workflows:
 
 PAM-SI's Build a Workflow [Website](https://nmfs-ost.github.io/PAM-workflows-template/)
 
+![](images/PAM_Workflows.png){fig-align="left"}
+
 Stand alone app to draw out a workflow: [Draw.io](https://app.diagrams.net/)
+
+![](images/Draw_io.png){fig-align="left"}
+
+Google Drawing:
+
+![](images/Google_Drawings.png){fig-align="left"}
 
 1. Map Out Your Process
 
