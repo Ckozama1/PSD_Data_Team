@@ -1,0 +1,26 @@
+---
+title: "Honu Count Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/HonuCount_Icon.png
+categories: [workflows,turtle]
+description: Workflow for Honu Count data collection.
+contact: Camyrn Allen
+---
+
+![](images/HonuCount_Icon.png){fig-align="left" width="250"}
+
+### Ideal Vision
+
+### Workflow Planning
+
+Honu Count Project [Google Folder](https://drive.google.com/drive/folders/1cNSISgX-4RdsiEpSyLsMEaUT0M03nOcp){target="_blank"}
+
+### Proposed Front-End
+
+- TBD

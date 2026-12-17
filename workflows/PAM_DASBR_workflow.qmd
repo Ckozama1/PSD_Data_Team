@@ -13,7 +13,7 @@ description: Workflow for all drifting acoustic recorder (DASBR) data.
 contact: Jennifer McCullough
 ---
 
-![](images/PAM_DASBR_Icon.png){fig-align="left" width="151"}
+![](images/PAM_DASBR_Icon.png){fig-align="left" width="250"}
 
 ### Current Status
 

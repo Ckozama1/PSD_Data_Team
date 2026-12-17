@@ -13,7 +13,7 @@ description: Workflow for real-time towed hydrophone array data.
 contact: Jennifer McCullough
 ---
 
-![](images/PAM_TowedArray_Icon.png){fig-align="left" width="151"}
+![](images/PAM_TowedArray_Icon.png){fig-align="left" width="250"}
 
 ### Current Status
 
