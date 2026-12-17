@@ -31,4 +31,4 @@ The backend is at \\picqueenfish\PSD\databases\Gear\_Database_CURRENT_be.accdb
 
 ### Proposed Front-End
 
-- TBD
+- would like this to be an app, or something similar, easily accessible on phone over wifi or cell service, without the need for network access
