@@ -1,12 +1,5 @@
 [
   {
-    "listing": "/about.html",
-    "items": [
-      "/databases/databases.html",
-      "/workflows/workflows.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/workflows/PAM_DASBR_workflow.html",
@@ -15,6 +8,7 @@
       "/workflows/assessment.html",
       "/databases/BioSamples.html",
       "/databases/CampGear.html",
+      "/workflows/assessment_cetaceans_workflow.html",
       "/databases/CetaceanGear.html",
       "/databases/Cetaceans.html",
       "/workflows/turtle_HonuCount_workflow.html",
@@ -22,6 +16,13 @@
       "/databases/SPA.html",
       "/databases/TDPS.html",
       "/workflows/turtle_1_workflow.html"
+    ]
+  },
+  {
+    "listing": "/about.html",
+    "items": [
+      "/databases/databases.html",
+      "/workflows/workflows.html"
     ]
   }
 ]
