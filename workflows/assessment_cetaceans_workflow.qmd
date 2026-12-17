@@ -1,0 +1,31 @@
+---
+title: "Cetacean Assessment Workflow"
+sidebar: main-docs
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    grid:
+      body-width: 1200px
+image: images/assessment_cetacean_icon.png
+categories: [workflows,cetacean]
+description: Assessment workflow development for cetaceans
+contact: Amanda Bradford, Marie Hill, Janelle Gardner
+---
+![](images/assessment_cetacean_icon.png){fig-align="left" width="250"}
+
+### Ideal Vision
+
+* Automated and reproducible pipeline from visual field data to analysis reports that are repeated (e.g., abundance estimates, injury determination reports) and from analysis results to SARs; data dashboards or other applicable products are maintained with long-term derived datasets for stakeholder access
+
+### Current Status
+
+![](images/Assessment_Cetacean_Workflow_Current.png){fig-align="left"}
+
+### Proposed System
+
+![](images/Assessment_Cetacean_Workflow_Proposed.png){fig-align="left"}
+
+### Resources
+
+* [Slide deck of proposed plan](https://docs.google.com/presentation/d/1FMfIX4NKHkGTqKR15dFSVRFeKmMt9z3gLrL7Gq-ZJaU/edit?slide=id.g31a6a5dc970_0_35#slide=id.g31a6a5dc970_0_35){target="_blank"}
